@@ -1,0 +1,17 @@
+{
+  "name": "azurekiln-collections",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cloud Bookmark Manager - A high-end digital archive for your links",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:web\"",
+    "dev:server": "cd server && npm run dev",
+    "dev:web": "cd web && npm run dev",
+    "install:all": "npm install && cd server && npm install && cd ../web && npm install",
+    "build": "cd server && npm run build && cd ../web && npm run build",
+    "start": "cd server && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
